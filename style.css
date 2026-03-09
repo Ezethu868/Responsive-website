@@ -1,0 +1,53 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color:#F1DEDE;
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+    color: white;
+}
+@media screen and (max-width:760px) {
+    header{
+        flex-direction: column;
+    }
+    .contact-info{
+        display: flex;
+        flex-direction:column;
+    }
+    .social-icons{
+        display: flex;
+        flex-direction: column;
+    }    
+}
+.social-icons i{
+    color: darksalmon;
+}
+.social-icons a i:hover{
+    background-color:#F1ABB9;
+}
+nav{
+    background-color:#FF00FF;
+    display: flex;
+    padding: 10px;
+    justify-content:space-between;
+    text-align: center;
+    flex-direction: row;
+}
+nav ul {
+    display: flex;
+    color: white;
+    list-style: none;
+}
+.nav-links a {
+    color: white;
+}
+.logo img{
+    width: 50px;
+}
+.search i{
+    color:white;
+    text-align: center;
+}
